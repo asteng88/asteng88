@@ -20,27 +20,27 @@
 
 ### Retro Computing & Real Hardware
 
-| Project | What It Does | Stack | Release |
-| :--- | :--- | :--- | :--- |
-| **[C64U-Studio](https://github.com/asteng88/C64U-Studio)** | Multi-language Commodore 64 Ultimate IDE (6502 ASM, C/C++, Python-to-6502, BASIC V2, SID), sprite & load-screen studio, and **MCP integration** for AI agents running directly on real C64U silicon over sub-second DMA/FTP. | Python · 6502 · MCP | [![Release](https://img.shields.io/github/v/release/asteng88/C64U-Studio?style=flat-square&color=3B82F6)](https://github.com/asteng88/C64U-Studio/releases/latest) |
-| **[Speccy](https://github.com/asteng88/Speccy)** | Native **ZX Spectrum 48K, 128K & ZX Spectrum Next** desktop emulator and game vault with 12,900+ per-game control guides, verified POKEs, and a live Lenslok optical prism decoder. | Rust · egui | [![Release](https://img.shields.io/github/v/release/asteng88/Speccy?style=flat-square&color=F59E0B)](https://github.com/asteng88/Speccy/releases/latest) |
-| **[BackMeUpScotty](https://github.com/asteng88/BackMeUpScotty)** | High-speed Windows kernel-DMA folder backup utility with switchable **ZX Spectrum 48K** and **Commodore 64 BASIC V2** retro interfaces. | Python · Win32 | [![Release](https://img.shields.io/github/v/release/asteng88/BackMeUpScotty?style=flat-square&color=10B981)](https://github.com/asteng88/BackMeUpScotty/releases/latest) |
+| Project | What It Does | Stack |
+| :--- | :--- | :--- |
+| **[C64U-Studio](https://github.com/asteng88/C64U-Studio)**<br />[![Release](https://img.shields.io/github/v/release/asteng88/C64U-Studio?style=flat-square&color=3B82F6)](https://github.com/asteng88/C64U-Studio/releases/latest) | Multi-language Commodore 64 Ultimate IDE (6502 ASM, C/C++, Python-to-6502, BASIC V2, SID), sprite & load-screen studio, and **MCP bridge** deploying to real C64U hardware over sub-second DMA/FTP. | Python · 6502 · MCP |
+| **[Speccy](https://github.com/asteng88/Speccy)**<br />[![Release](https://img.shields.io/github/v/release/asteng88/Speccy?style=flat-square&color=F59E0B)](https://github.com/asteng88/Speccy/releases/latest) | Native **ZX Spectrum 48K, 128K & ZX Spectrum Next** desktop emulator and game vault with 12,900+ control guides, verified POKEs, and a live Lenslok optical prism decoder. | Rust · egui |
+| **[BackMeUpScotty](https://github.com/asteng88/BackMeUpScotty)**<br />[![Release](https://img.shields.io/github/v/release/asteng88/BackMeUpScotty?style=flat-square&color=10B981)](https://github.com/asteng88/BackMeUpScotty/releases/latest) | High-speed Windows kernel-DMA folder backup utility with switchable **ZX Spectrum 48K** and **Commodore 64 BASIC V2** retro interfaces. | Python · Win32 |
 
 ### Native Desktop Applications in Python and Rust
 
-| Project | What It Does | Stack | Release |
-| :--- | :--- | :--- | :--- |
-| **[Syllabary](https://github.com/asteng88/Syllabary)** | Fast, 100% offline desktop word processor & **PDF / DOCX / ODT / MD / GDOC / WPX** studio with 17 bundled open-source fonts — zero cloud lock-in, zero Electron bloat. | Rust · egui | [![Release](https://img.shields.io/github/v/release/asteng88/Syllabary?style=flat-square&color=F59E0B)](https://github.com/asteng88/Syllabary/releases/latest) |
-| **[Iconverter](https://github.com/asteng88/Iconverter)** | High-precision raster-to-SVG studio reconstructing true SVG linear/radial gradients plus complete 12-slot Apple `.icns` and multi-size Windows `.ico` bundles. | Python · ModernTtk | [![Release](https://img.shields.io/github/v/release/asteng88/Iconverter?style=flat-square&color=06B6D4)](https://github.com/asteng88/Iconverter/releases/latest) |
-| **[parcel](https://github.com/asteng88/parcel)** | Native **Omarchy & Arch Linux** app installer, cross-distro Pacman converter (`.AppImage`, `.deb`, `.rpm`), and AUR publisher built for Hyprland / Wayland. | C++17 · Qt 6 Quick | [![Release](https://img.shields.io/github/v/release/asteng88/parcel?style=flat-square&color=EC4899)](https://github.com/asteng88/parcel/releases/latest) |
+| Project | What It Does | Stack |
+| :--- | :--- | :--- |
+| **[Syllabary](https://github.com/asteng88/Syllabary)**<br />[![Release](https://img.shields.io/github/v/release/asteng88/Syllabary?style=flat-square&color=F59E0B)](https://github.com/asteng88/Syllabary/releases/latest) | Fast, 100% offline desktop word processor & **PDF / DOCX / ODT / MD / GDOC / WPX** studio with 17 bundled open-source fonts for Windows, Linux, and macOS — zero cloud lock-in, zero Electron bloat. | Rust · egui |
+| **[Iconverter](https://github.com/asteng88/Iconverter)**<br />[![Release](https://img.shields.io/github/v/release/asteng88/Iconverter?style=flat-square&color=06B6D4)](https://github.com/asteng88/Iconverter/releases/latest) | High-precision raster-to-SVG studio reconstructing true SVG linear/radial gradients plus complete 12-slot Apple `.icns` and multi-size Windows `.ico` bundles. | Python · ModernTtk |
+| **[parcel](https://github.com/asteng88/parcel)**<br />[![Release](https://img.shields.io/github/v/release/asteng88/parcel?style=flat-square&color=EC4899)](https://github.com/asteng88/parcel/releases/latest) | Native **Omarchy & Arch Linux** app installer, cross-distro Pacman converter (`.AppImage`, `.deb`, `.rpm`), and AUR publisher built for Hyprland / Wayland. | C++17 · Qt 6 Quick |
 
 ### Cross-Language UI Design Systems
 
-| Project | What It Does | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **[ModernUI](https://github.com/asteng88/ModernUI)** | Single-Source-of-Truth design system sharing **11 Fluent & developer themes**, 8 semantic color roles, and **784+ Fluent Duotone SVG icons** with strict cross-language API parity. | Python · Rust · SVG | [ModernTtk](https://github.com/asteng88/ModernTtk) · [ModernRust](https://github.com/asteng88/ModernRust) |
-| **[ModernTtk](https://github.com/asteng88/ModernTtk)** | Modern Windows 11 Fluent Design & semantic UI library for Python `tkinter` / `ttk` with 4x supersampled Pillow rendering, gauges, and smooth animations. | Python · Tkinter | [![Release](https://img.shields.io/github/v/release/asteng88/ModernTtk?style=flat-square&color=6366F1)](https://github.com/asteng88/ModernTtk/releases/latest) |
-| **[ModernRust](https://github.com/asteng88/ModernRust)** | Windows 11 Fluent Design & semantic component library for Rust `egui` with animated widgets, menus, and embedded HiDPI SVG icons. | Rust · egui | [![Release](https://img.shields.io/github/v/release/asteng88/ModernRust?style=flat-square&color=DEA584)](https://github.com/asteng88/ModernRust/releases/latest) |
+| Project | What It Does | Stack |
+| :--- | :--- | :--- |
+| **[ModernUI](https://github.com/asteng88/ModernUI)**<br />[ModernTtk](https://github.com/asteng88/ModernTtk) · [ModernRust](https://github.com/asteng88/ModernRust) | Single-Source-of-Truth design system sharing **11 Fluent & developer themes**, 8 semantic color roles, and **784+ Fluent Duotone SVG icons** with strict cross-language API parity. | Python · Rust · SVG |
+| **[ModernTtk](https://github.com/asteng88/ModernTtk)**<br />[![Release](https://img.shields.io/github/v/release/asteng88/ModernTtk?style=flat-square&color=6366F1)](https://github.com/asteng88/ModernTtk/releases/latest) | Modern Windows 11 Fluent Design & semantic UI library for Python `tkinter` / `ttk` with 4x supersampled Pillow rendering, gauges, and smooth animations. | Python · Tkinter |
+| **[ModernRust](https://github.com/asteng88/ModernRust)**<br />[![Release](https://img.shields.io/github/v/release/asteng88/ModernRust?style=flat-square&color=DEA584)](https://github.com/asteng88/ModernRust/releases/latest) | Windows 11 Fluent Design & semantic component library for Rust `egui` with animated widgets, menus, and embedded HiDPI SVG icons. | Rust · egui |
 
 ---
 
